@@ -1,0 +1,14 @@
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\bin\Debug\net8.0\Factory Design Pattern.exe
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\bin\Debug\net8.0\Factory Design Pattern.deps.json
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\bin\Debug\net8.0\Factory Design Pattern.runtimeconfig.json
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\bin\Debug\net8.0\Factory Design Pattern.dll
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\bin\Debug\net8.0\Factory Design Pattern.pdb
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\Factory Design Pattern.GeneratedMSBuildEditorConfig.editorconfig
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\Factory Design Pattern.AssemblyInfoInputs.cache
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\Factory Design Pattern.AssemblyInfo.cs
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\Factory Design Pattern.csproj.CoreCompileInputs.cache
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\Factory Design Pattern.dll
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\refint\Factory Design Pattern.dll
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\Factory Design Pattern.pdb
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\Factory Design Pattern.genruntimeconfig.cache
+A:\New folder (2)\Factory Design Pattern\Factory Design Pattern\obj\Debug\net8.0\ref\Factory Design Pattern.dll

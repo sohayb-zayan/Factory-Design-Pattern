@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\New folder (2)\\Factory Design Pattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|a:\\new folder (2)\\factory design pattern\\factory design pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|solutionrelative:factory design pattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|a:\\new folder (2)\\factory design pattern\\factory design pattern\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|solutionrelative:factory design pattern\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|a:\\new folder (2)\\factory design pattern\\factory design pattern\\historybook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|solutionrelative:factory design pattern\\historybook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|a:\\new folder (2)\\factory design pattern\\factory design pattern\\geography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|solutionrelative:factory design pattern\\geography.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|a:\\new folder (2)\\factory design pattern\\factory design pattern\\bookfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3E1EEF-3CF7-41E0-B0AE-9BB876B9CF33}|Factory Design Pattern\\Factory Design Pattern.csproj|solutionrelative:factory design pattern\\bookfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookFactory.cs",
+              "DocumentMoniker": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\BookFactory.cs",
+              "RelativeDocumentMoniker": "Factory Design Pattern\\BookFactory.cs",
+              "ToolTip": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\BookFactory.cs",
+              "RelativeToolTip": "Factory Design Pattern\\BookFactory.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:44:01.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Geography.cs",
+              "DocumentMoniker": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\Geography.cs",
+              "RelativeDocumentMoniker": "Factory Design Pattern\\Geography.cs",
+              "ToolTip": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\Geography.cs",
+              "RelativeToolTip": "Factory Design Pattern\\Geography.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:01:06.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HistoryBook.cs",
+              "DocumentMoniker": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\HistoryBook.cs",
+              "RelativeDocumentMoniker": "Factory Design Pattern\\HistoryBook.cs",
+              "ToolTip": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\HistoryBook.cs",
+              "RelativeToolTip": "Factory Design Pattern\\HistoryBook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:39:45.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\Book.cs",
+              "RelativeDocumentMoniker": "Factory Design Pattern\\Book.cs",
+              "ToolTip": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\Book.cs",
+              "RelativeToolTip": "Factory Design Pattern\\Book.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:24:20.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\Program.cs",
+              "RelativeDocumentMoniker": "Factory Design Pattern\\Program.cs",
+              "ToolTip": "A:\\New folder (2)\\Factory Design Pattern\\Factory Design Pattern\\Program.cs",
+              "RelativeToolTip": "Factory Design Pattern\\Program.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAxwDkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T15:23:17.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
